@@ -37,15 +37,22 @@ Write the answers the user will paste into an application form, in their own voi
 
 ## Output
 
-Per question, in chat and in the file:
+Per question, in chat and in the file, one block between separator lines. The question and the count go in the separator header; only the paste-ready answer sits between separators:
 
 ```
-Q: <the question as written>
-A: <the answer>
-(N words / N characters)
+Application answers | Acme | Senior Engineer | 2026-12-08
+
+========== Q1: Why do you want to work here? (96 words) ==========
+<the answer, exactly as it should be pasted>
+
+========== Q1 SHORT: Why do you want to work here? (48 words) ==========
+<the shorter answer>
+
+========== Q2: Describe a challenge you solved. (110 words) ==========
+<the answer>
 ```
 
-If a limit is tight or the user may want options, add a shorter version under the same question, labelled `Short:`. Do not offer several different angles unless asked.
+Use the count the form uses (words or characters) and say which. Add a `SHORT` block only when a limit is tight or the user may want options; each short answer is its own block, never a second paragraph inside the first. Do not offer several different angles unless asked.
 
 After the answers, list anything you could not answer from the resume (a missing notice period, a salary figure, a portfolio link) as questions for the user, in chat only. Never put a placeholder in an answer.
 

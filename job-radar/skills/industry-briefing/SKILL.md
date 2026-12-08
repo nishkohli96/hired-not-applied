@@ -43,7 +43,7 @@ After delivering, offer once: if a scheduling tool is available, to set up this 
 
 ## Save it
 
-Write the result to `research/industry-briefing/<YYYY-MM-DD>.md` under the output root, following `../../references/output-files.md`: the full briefing. Then show it in chat as usual and give the path in one line only if it is the first file you save this session; later saves in the same session do not repeat it (see `../../references/output-files.md`).
+Write the result to `research/industry-briefing/<YYYY-MM-DD>-<focus>.md` under the output root, where `<focus>` is a short lowercase hyphenated slug of what the run covered (the target role, region or industry, for example `senior-frontend-india`); a run with different inputs on the same day gets its own file, and only a rerun of the same inputs replaces or appends to it. Follow `../../references/output-files.md`: the full briefing. Then show it in chat as usual and give the path in one line only if it is the first file you save this session; later saves in the same session do not repeat it (see `../../references/output-files.md`).
 
 ## Rules
 

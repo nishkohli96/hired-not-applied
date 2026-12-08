@@ -6,7 +6,7 @@ All notable changes to hired-not-applied. The marketplace version is the number 
 job-radar 0.4.0 · networking 0.14.0
 
 ### Changed
-- **Output is grouped in folders, not long file names.** Research is saved as `research/<skill>/<file>` (`research/hiring-radar/2026-12-08.md`, `research/company-intel/Acme.md`) and per-contact work as `people/<Person>/brief.md`, `coffee-chat.md`, `common-ground.md`, so each skill's results can be browsed in one place. Company work still lives in `applications/<Company>/`. Existing files are not moved.
+- **Output is grouped in folders, not long file names.** Research is saved as `research/<skill>/<file>` (`research/hiring-radar/2026-12-08.md`, `research/company-intel/Acme.md`) and per-contact work as `people/<Person>/brief.md`, `coffee-chat.md`, `common-ground.md`, so each skill's results can be browsed in one place. Company work still lives in `applications/<Company>/`. Dated runs (hiring-radar, remote-radar, industry-briefing) are named `<date>-<focus>.md`, so two runs on one day with different inputs don't overwrite each other. Existing files are not moved.
 
 ## [0.24.0] - 2026-11-13
 job-decode 0.15.0

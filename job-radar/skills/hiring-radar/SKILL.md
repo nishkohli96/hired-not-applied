@@ -90,7 +90,7 @@ If the output is long, offer once to save it as a document. Do not add advice be
 
 ## Save it
 
-Write the result to `research/hiring-radar/<YYYY-MM-DD>.md` under the output root, following `../../references/output-files.md`: the ranked table and the per-company detail. Then show it in chat as usual and give the path in one line only if it is the first file you save this session; later saves in the same session do not repeat it (see `../../references/output-files.md`).
+Write the result to `research/hiring-radar/<YYYY-MM-DD>-<focus>.md` under the output root, where `<focus>` is a short lowercase hyphenated slug of what the run covered (the target role, region or industry, for example `senior-frontend-india`); a run with different inputs on the same day gets its own file, and only a rerun of the same inputs replaces or appends to it. Follow `../../references/output-files.md`: the ranked table and the per-company detail. Then show it in chat as usual and give the path in one line only if it is the first file you save this session; later saves in the same session do not repeat it (see `../../references/output-files.md`).
 
 ## Rules
 
