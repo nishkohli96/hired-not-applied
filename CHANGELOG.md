@@ -2,6 +2,18 @@
 
 All notable changes to hired-not-applied. The marketplace version is the number in `.claude-plugin/marketplace.json`; each entry lists the plugin versions it shipped. Format follows [Keep a Changelog](https://keepachangelog.com).
 
+## [0.25.0] - 2026-12-08
+job-radar 0.4.0 · networking 0.14.0
+
+### Changed
+- **Output is grouped in folders, not long file names.** Research is saved as `research/<skill>/<file>` (`research/hiring-radar/2026-12-08.md`, `research/company-intel/Acme.md`) and per-contact work as `people/<Person>/brief.md`, `coffee-chat.md`, `common-ground.md`, so each skill's results can be browsed in one place. Company work still lives in `applications/<Company>/`. Dated runs (hiring-radar, remote-radar, industry-briefing) are named `<date>-<focus>.md`, so two runs on one day with different inputs don't overwrite each other. Existing files are not moved.
+
+## [0.24.0] - 2026-11-13
+job-decode 0.15.0
+
+### Added
+- **`application-answers`** skill: answers the open-ended questions on a job application form from your resume, in first person, confident and conversational, with one or two of your real metrics per answer and no AI phrasing. Factual fields (notice period, location) come from `resume.md`; salary is never invented. Saved as paste-ready `applications/<Company>/application-answers-<role>.txt`.
+
 ## [0.23.0] - 2026-11-13
 job-radar 0.3.2 · job-decode 0.14.2 · networking 0.13.0
 

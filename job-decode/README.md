@@ -7,6 +7,7 @@ You have the job description. Decode it and position yourself for it. Works acro
 | `resume-setup` | Save your resume once as `resume.md` with a proof bank; every skill reuses it | "Set up my resume" |
 | `decode-jd` | Read a JD from the hiring manager's side: why the role exists, ranked priorities, business challenges, success profile, what keeps the HM up at night, weighted skills, ATS keywords, 10 likely interview questions, red flags, and how to position your resume | "Decode this JD" |
 | `fit-check` | Score your match /100 with evidence, gaps, and an Apply / Network first / Skip call | "Am I a fit for this?" |
+| `application-answers` | Answers the open-ended questions on an application form in your voice, with your real metrics | "Answer these application questions" |
 | `resume-alignment` | Check a professionally written resume against one JD without rewriting it: top 5 priorities, ranked keywords, strong / partial / missing matches, what to emphasise, supported keywords and where they fit, 5-point action plan | "Check my resume against this JD, don't rewrite it" |
 | `tailor-resume` | Rewrite your real resume for one job in the right regional format | "Tailor my CV for this role, Gulf format" |
 | `video-cover-letter` | 2–3 minute spoken script (280–380 words): excitement, match, relevance, one achievement, close; plus delivery coaching | "Write a video cover letter for this role" |

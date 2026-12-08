@@ -20,7 +20,7 @@ Create or update the one resume file all skills in this plugin collection use. S
 
 Follow `references/resume-template.md`:
 - **Frontmatter**: fill `name`, `headline`, `location`, `email`, `links` from the resume. Leave `targets`, `availability`, `work_authorization` empty if the resume doesn't state them.
-- **Body**: keep every role, date, bullet and number as written, and keep the formatting: bold text stays `**bold**` (the user's bolded metrics included) and every link stays `[text](url)` (LinkedIn, GitHub, projects, packages, certifications). Never flatten a link to plain text or drop a URL. Normalize headings to the template's sections. Don't rewrite or embellish bullets here; tailoring happens per job in `tailor-resume`.
+- **Body**: keep every role, date, bullet and number as written, and keep the formatting: bold text stays `**bold**` (the user's bolded metrics included) and every link stays `[text](url)` (LinkedIn, GitHub, projects, packages, certifications). Never flatten a link to plain text or drop a URL. Normalize headings to the template's sections. Don't rewrite or embellish bullets here; tailoring happens per job in `tailor-resume`. Keep the header contact line in this order: email, phone, LinkedIn, GitHub, city. The city is always last and only present if the resume has one. The email is written as `[address](mailto:address)`, and LinkedIn and GitHub as `[LinkedIn](url)` and `[GitHub](url)`.
 - **Proof bank**: extract every fact with a number, team size, recognisable brand/client, scale or ownership, as short rows (types: Leadership, Impact, Scale / brand, Ownership, Craft). Only numbers that appear in the resume.
 
 Then ask, in **one** message, only for what's missing and useful across skills:

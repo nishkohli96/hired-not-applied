@@ -22,11 +22,13 @@ If no location can be written to (the Claude app with no file access), show the 
 ```
 <output root>/
   applications/<Company>/          one folder per company applied to
-  people/                          per-contact prep
-  research/                        companies, market and industry work
-  outreach/                        the outreach log
+  people/<Person>/                 one folder per contact: brief.md, coffee-chat.md, common-ground.md
+  research/<skill>/                one folder per research skill, one file per run
+  outreach/                        the outreach log (tracker.csv)
   profile/                         positioning that isn't job-specific
 ```
+
+**Group by folder, not by long file names.** A skill that produces many files over time gets its own folder, so the user can browse it. Research goes to `research/<skill>/`, with the file named for what makes the run unique: the date plus a short `<focus>` slug (the role, region or industry) for the dated runs, so two runs on one day never overwrite each other, and the company for the per-company ones: `research/hiring-radar/2026-12-08-senior-frontend-india.md`, `research/remote-radar/2026-12-08-senior-frontend-india.md`, `research/industry-briefing/2026-12-08-fintech.md`, `research/market-value/Acme-senior-engineer.md`, `research/company-intel/Acme.md`, `research/hiring-deep-dive/Acme.md`. Never put the skill name in the file name when the folder already says it, and never save a research file straight into `research/`. Per-person work goes in `people/<Person>/`, the person's name as they write it with underscores for spaces (`people/Priya_Sharma/brief.md`); use the existing folder for the same person. Company-specific work stays in `applications/<Company>/`, where the files for one company and role belong side by side. `profile/` and `outreach/` hold single files, so they stay flat.
 
 **The folder is the company name and nothing else**: `applications/Innovaccer/`, `applications/FNP/`, `applications/Reel_Security/`. Write it the way the company writes its own name, keep its capitalisation, drop legal suffixes (Inc, Ltd, Pvt, LLC), and join multiple words with underscores. Never put the role in the folder name. If a folder for that company already exists, use it, and never make a near-duplicate (`Innovaccer` and `innovaccer-sde3`).
 
