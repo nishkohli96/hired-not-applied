@@ -101,8 +101,10 @@ Everything a skill produces is written to a file in the folder you run Claude fr
 
 ```
 applications/CompanyName/        decode-jd-sde3-backend.md, cold-email-sde3-backend-priya-sharma.txt, the tailored resume…
-people/                          per-contact prep
-research/                        company, market and industry briefs
+people/Priya_Sharma/             brief.md, coffee-chat.md, common-ground.md for one contact
+research/hiring-radar/           2026-12-08.md, one file per run
+research/company-intel/          Acme.md, one file per company (same for remote-radar,
+                                 industry-briefing, market-value, hiring-deep-dive)
 outreach/                        your outreach log
 profile/                         positioning that isn't tied to one job
 ```
@@ -136,6 +138,7 @@ A job search runs in that order: **job-radar** finds the targets, **job-decode**
 | `resume-setup` | Same as above (included so each plugin works alone) |
 | `decode-jd` | Reads a job description from the hiring manager's side: priorities, worries, skills, likely interview questions |
 | `fit-check` | Scores your match out of 100 with gaps and an apply / network first / skip call |
+| `application-answers` | Answers the open-ended questions on an application form in your voice, with your real metrics | "Answer these application questions" |
 | `resume-alignment` | Checks your resume against a job without rewriting it: matches, gaps, keywords to consider |
 | `tailor-resume` | Creates a tailored copy of your resume in the right regional format |
 | `video-cover-letter` | 2–3 minute spoken script plus delivery tips |
